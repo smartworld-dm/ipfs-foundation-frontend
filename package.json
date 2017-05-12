@@ -1,8 +1,8 @@
 {
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "build": "cross-env NODE_ENV=production webpack -p",
+    "start": "node init && node index.js",
+    "build": "node init && cross-env NODE_ENV=production webpack -p",
     "watch": "cross-env NODE_ENV=development webpack -d --watch",
     "ipfs": "cross-env NODE_ENV=production npm run build && cross-env NODE_ENV=production node scripts/publish-to-ipfs.js",
     "ipfs-publish-only": "cross-env NODE_ENV=production node scripts/publish-to-ipfs.js",
